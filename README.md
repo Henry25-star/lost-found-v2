@@ -70,3 +70,4 @@ Change this password after first login. Public registration always creates a reg
 ## Notes
 This is a starter implementation. It includes authentication, roles, item reports, photo uploads, browse/search, claims, profile editing, and basic admin management. Email notifications, password reset, production hardening, and advanced analytics can be added next.
 # lost-found-v2
+# lost-found-v2
